@@ -1,0 +1,320 @@
+{
+  "ledger_version": "1.0.0",
+  "suite_version": "3.3.0",
+  "created_at": "2026-12-26T13:14:02Z",
+  "request": {
+    "summary": "Audit chi tiet tung trang minhhungdecor.com",
+    "mode": "broad",
+    "authorized_boundary": "read-only audit; no site changes"
+  },
+  "overall_state": "blocked",
+  "skills": [
+    {
+      "skill": "ai-search-research",
+      "state": "not-applicable",
+      "reason": "Request is a page-level SEO audit; no AI-engine evidence requested",
+      "evidence_refs": [],
+      "output_refs": [],
+      "blocker": null,
+      "owner_decision_ref": null
+    },
+    {
+      "skill": "seo-aeo",
+      "state": "not-applicable",
+      "reason": "Answer-readiness audit not requested; noted answer-first blocks only as content advice",
+      "evidence_refs": [],
+      "output_refs": [],
+      "blocker": null,
+      "owner_decision_ref": null
+    },
+    {
+      "skill": "seo-geo",
+      "state": "not-applicable",
+      "reason": "No AI citation/entity audit requested",
+      "evidence_refs": [],
+      "output_refs": [],
+      "blocker": null,
+      "owner_decision_ref": null
+    },
+    {
+      "skill": "ai-visibility-monitor",
+      "state": "not-applicable",
+      "reason": "No AI visibility measurement requested",
+      "evidence_refs": [],
+      "output_refs": [],
+      "blocker": null,
+      "owner_decision_ref": null
+    },
+    {
+      "skill": "seo",
+      "state": "completed",
+      "reason": "Router: intake, 27-skill screen, synthesis of one audit report",
+      "evidence_refs": [
+        "audit-chi-tiet-tung-trang.md"
+      ],
+      "output_refs": [
+        "audit-chi-tiet-tung-trang.md"
+      ],
+      "blocker": null,
+      "owner_decision_ref": null
+    },
+    {
+      "skill": "seo-action-plan",
+      "state": "deferred-by-owner",
+      "reason": "Owner asked for an audit only; tickets not requested",
+      "evidence_refs": [
+        "audit-chi-tiet-tung-trang.md"
+      ],
+      "output_refs": [],
+      "blocker": null,
+      "owner_decision_ref": "user request: audit chi tiết từng trang (no implementation)"
+    },
+    {
+      "skill": "seo-agentic",
+      "state": "not-applicable",
+      "reason": "No agent task journeys requested",
+      "evidence_refs": [],
+      "output_refs": [],
+      "blocker": null,
+      "owner_decision_ref": null
+    },
+    {
+      "skill": "seo-architecture",
+      "state": "completed",
+      "reason": "Redirected internal links and hub/ownership recommendations; full link graph not crawled (limitation)",
+      "evidence_refs": [
+        "audit-chi-tiet-tung-trang.md"
+      ],
+      "output_refs": [
+        "audit-chi-tiet-tung-trang.md"
+      ],
+      "blocker": null,
+      "owner_decision_ref": null
+    },
+    {
+      "skill": "seo-authority",
+      "state": "blocked",
+      "reason": "Backlink data unavailable",
+      "evidence_refs": [
+        "audit-chi-tiet-tung-trang.md"
+      ],
+      "output_refs": [
+        "audit-chi-tiet-tung-trang.md"
+      ],
+      "blocker": "Ahrefs connector failed to connect; no backlink export supplied",
+      "owner_decision_ref": null
+    },
+    {
+      "skill": "seo-audit",
+      "state": "completed",
+      "reason": "Multi-lane audit of 44 URLs via external page checks",
+      "evidence_refs": [
+        "audit-chi-tiet-tung-trang.md"
+      ],
+      "output_refs": [
+        "audit-chi-tiet-tung-trang.md"
+      ],
+      "blocker": null,
+      "owner_decision_ref": null
+    },
+    {
+      "skill": "seo-commerce",
+      "state": "completed",
+      "reason": "Product/category pages: Product schema, thin product meta, false material claim",
+      "evidence_refs": [
+        "audit-chi-tiet-tung-trang.md"
+      ],
+      "output_refs": [
+        "audit-chi-tiet-tung-trang.md"
+      ],
+      "blocker": null,
+      "owner_decision_ref": null
+    },
+    {
+      "skill": "seo-competitor-pages",
+      "state": "not-applicable",
+      "reason": "No comparison/vs pages requested or present",
+      "evidence_refs": [],
+      "output_refs": [],
+      "blocker": null,
+      "owner_decision_ref": null
+    },
+    {
+      "skill": "seo-content",
+      "state": "completed",
+      "reason": "Meta copy quality, stale dates, clickbait/health claims, factual error (S5-S8, 3.x)",
+      "evidence_refs": [
+        "audit-chi-tiet-tung-trang.md"
+      ],
+      "output_refs": [
+        "audit-chi-tiet-tung-trang.md"
+      ],
+      "blocker": null,
+      "owner_decision_ref": null
+    },
+    {
+      "skill": "seo-hreflang",
+      "state": "not-applicable",
+      "reason": "Single-language Vietnamese site, no locale variants observed",
+      "evidence_refs": [],
+      "output_refs": [],
+      "blocker": null,
+      "owner_decision_ref": null
+    },
+    {
+      "skill": "seo-images",
+      "state": "completed",
+      "reason": "Alt-text gaps per page; template-level fix (S2)",
+      "evidence_refs": [
+        "audit-chi-tiet-tung-trang.md"
+      ],
+      "output_refs": [
+        "audit-chi-tiet-tung-trang.md"
+      ],
+      "blocker": null,
+      "owner_decision_ref": null
+    },
+    {
+      "skill": "seo-local",
+      "state": "completed",
+      "reason": "NAP/LocalBusiness checks recommended; GBP not accessible (limitation)",
+      "evidence_refs": [
+        "audit-chi-tiet-tung-trang.md"
+      ],
+      "output_refs": [
+        "audit-chi-tiet-tung-trang.md"
+      ],
+      "blocker": null,
+      "owner_decision_ref": null
+    },
+    {
+      "skill": "seo-news-discover",
+      "state": "not-applicable",
+      "reason": "Not a news publisher",
+      "evidence_refs": [],
+      "output_refs": [],
+      "blocker": null,
+      "owner_decision_ref": null
+    },
+    {
+      "skill": "seo-page",
+      "state": "completed",
+      "reason": "Per-page title/meta/H1/canonical/schema review in section 3",
+      "evidence_refs": [
+        "audit-chi-tiet-tung-trang.md"
+      ],
+      "output_refs": [
+        "audit-chi-tiet-tung-trang.md"
+      ],
+      "blocker": null,
+      "owner_decision_ref": null
+    },
+    {
+      "skill": "seo-plan",
+      "state": "completed",
+      "reason": "Top-5 prioritized order with timing vs core update (section 4)",
+      "evidence_refs": [
+        "audit-chi-tiet-tung-trang.md"
+      ],
+      "output_refs": [
+        "audit-chi-tiet-tung-trang.md"
+      ],
+      "blocker": null,
+      "owner_decision_ref": null
+    },
+    {
+      "skill": "seo-programmatic",
+      "state": "not-applicable",
+      "reason": "No template-generated landing page system observed in scope",
+      "evidence_refs": [],
+      "output_refs": [],
+      "blocker": null,
+      "owner_decision_ref": null
+    },
+    {
+      "skill": "seo-research",
+      "state": "completed",
+      "reason": "Query-to-page ownership and cannibalization clusters from GSC (section 2)",
+      "evidence_refs": [
+        "audit-chi-tiet-tung-trang.md"
+      ],
+      "output_refs": [
+        "audit-chi-tiet-tung-trang.md"
+      ],
+      "blocker": null,
+      "owner_decision_ref": null
+    },
+    {
+      "skill": "seo-performance",
+      "state": "completed",
+      "reason": "GSC 90-day page metrics and Dec 1-15 daily query/page data; PSI field data",
+      "evidence_refs": [
+        "audit-chi-tiet-tung-trang.md"
+      ],
+      "output_refs": [
+        "audit-chi-tiet-tung-trang.md"
+      ],
+      "blocker": null,
+      "owner_decision_ref": null
+    },
+    {
+      "skill": "seo-schema",
+      "state": "completed",
+      "reason": "Detected schema types per page; BlogPosting/Product gaps (S4)",
+      "evidence_refs": [
+        "audit-chi-tiet-tung-trang.md"
+      ],
+      "output_refs": [
+        "audit-chi-tiet-tung-trang.md"
+      ],
+      "blocker": null,
+      "owner_decision_ref": null
+    },
+    {
+      "skill": "seo-sitemap",
+      "state": "completed",
+      "reason": "Sitemap discovery failure finding S1; sitemap contents not readable from this environment",
+      "evidence_refs": [
+        "audit-chi-tiet-tung-trang.md"
+      ],
+      "output_refs": [
+        "audit-chi-tiet-tung-trang.md"
+      ],
+      "blocker": null,
+      "owner_decision_ref": null
+    },
+    {
+      "skill": "seo-technical",
+      "state": "completed",
+      "reason": "Status, robots, noindex, canonical, redirects, sitemap discovery, PageSpeed (S1,S3,S9)",
+      "evidence_refs": [
+        "audit-chi-tiet-tung-trang.md"
+      ],
+      "output_refs": [
+        "audit-chi-tiet-tung-trang.md"
+      ],
+      "blocker": null,
+      "owner_decision_ref": null
+    },
+    {
+      "skill": "seo-video",
+      "state": "not-applicable",
+      "reason": "No video watch pages in scope",
+      "evidence_refs": [],
+      "output_refs": [],
+      "blocker": null,
+      "owner_decision_ref": null
+    },
+    {
+      "skill": "optimise-seo",
+      "state": "deferred-by-owner",
+      "reason": "No implementation authorized; read-only audit",
+      "evidence_refs": [],
+      "output_refs": [],
+      "blocker": null,
+      "owner_decision_ref": "user request: audit chi tiết từng trang (no implementation)"
+    }
+  ],
+  "coverage_summary": "17 completed, 1 blocked (seo-authority: no backlink source), 2 deferred-by-owner (action plan, implementation), 7 not-applicable. Read-only audit of 44 URLs delivered in audit-chi-tiet-tung-trang.md.",
+  "limitations": []
+}

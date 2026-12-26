@@ -1,0 +1,24 @@
+{
+  "ledger_version": "1.0.0",
+  "title": "Audit SEO minhhungdecor.com",
+  "steps": [
+    {
+      "id": "audit",
+      "path": "audit-chi-tiet-tung-trang.md",
+      "title": "Audit chi tiết từng trang",
+      "status": "completed",
+      "owner": "seo router",
+      "outcome": "44 URL kiểm tra, lỗi toàn site, nhóm trùng từ khóa, top 5",
+      "sha256": "bdb8a8d105b0a5f6dffb503dcc0db54804c7c4cfae40b3278f45710da403db8b"
+    },
+    {
+      "id": "summary",
+      "path": "delivery-summary.md",
+      "title": "Tóm tắt kết quả",
+      "status": "completed",
+      "owner": "seo router",
+      "outcome": "Tóm tắt và bước tiếp theo",
+      "sha256": "08978fa67d49e67181f50c91a7e4d84fa897a0809eddedd3a18155f9e0b0175c"
+    }
+  ]
+}
